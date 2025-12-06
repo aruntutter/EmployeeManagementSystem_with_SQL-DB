@@ -125,7 +125,7 @@
                                                 <asp:Button runat="server" Text="Edit"
                                                     CssClass="btn btn-sm btn-outline-primary me-1" OnClick="Edit_Employee_Click" />
                                                 <asp:Button runat="server" Text="Delete"
-                                                    CssClass="btn btn-sm btn-outline-danger" OnClick="Delete_Employee_Click" />
+                                                    CssClass="btn btn-sm btn-outline-danger" OnClick="Delete_Employee_Click"  OnClientClick="return confirm('Are you sure you want to delete this employee?');"/>
                                             </div>
                                         </ItemTemplate>
                                     </asp:TemplateField>
